@@ -1,6 +1,6 @@
 ---
 name: plan-it
-description: Propose a short plan before anything gets built: version 1 first, then each new change.
+description: "Propose a short plan before anything gets built: version 1 first, then each new change."
 disable-model-invocation: true
 ---
 

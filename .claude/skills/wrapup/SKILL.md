@@ -1,6 +1,6 @@
 ---
 name: wrapup
-description: End the session: notes, scorecard, recall questions, build review.
+description: "End the session: notes, scorecard, recall questions, build review."
 disable-model-invocation: true
 ---
 
