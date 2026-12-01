@@ -1,29 +1,11 @@
 ---
 name: start
-description: Pick a first build from the menu and write the brief.
+description: Bring an idea or choose a first page, then agree on one change you can see.
 disable-model-invocation: true
 ---
 
-Don't build anything yet. Don't touch docs/ until the brief is approved.
-
-1. If the brief is already filled in, say what it says and suggest /pickup instead. Stop.
-2. Ask: "Is this your first project with me?" If not, set Coaching level to light when you save the brief.
-3. Offer the menu, one line each, and say which you'd pick:
-   - A personal page about you: what you do, what you're into, a way to reach you that you're happy to share publicly. (My pick for a first build.)
-   - A page for a hobby or club.
-   - A page for an event or trip.
-   All three are one page that opens in a web browser and can go online later.
-4. Ask these one at a time to decide what goes on the page:
-   - "Who would you want to send this page to?"
-   - "What do people usually ask you about?"
-   - "What are three things you'd want on it?"
-5. Check the size: version 1 should be describable in two sentences and buildable in about an hour.
-6. Fill in the brief one question at a time, in their own words. Don't add ideas they didn't give you; if you want to suggest one, ask first. Remind them it may be public later: no home address, phone number or anything private.
-7. Show the finished brief and ask them to approve it before you save it. Name habit 1 (giving context) in one line, and count it under "Reminded" in HABITS.md when you save the brief, because you asked the questions.
-8. Right after saving, give a short tour of the project, one line each:
-   - A file ending in .md is a plain text file you can read, like a note.
-   - CLAUDE.md, at the top of the folder, is your brief. You can ask me to change it any time.
-   - NOTES.md holds the plan, the log and the words you've learned. HABITS.md is your scorecard.
-   - The docs folder is your website. versions/ and set-aside/ will hold your saves and anything we set aside.
-   - There's also a hidden .claude folder with my coaching rules, including a second CLAUDE.md. That one runs the project, so I can't change it, and you don't need to.
-9. Say in one line: "This kit teaches you how to work with me (Claude Code), not web design, so your page stays plain unless you ask for a look. Once version 1 is done, colours and a font can be their own change." Then say: "Next, type /plan-it. After each change, /check tests it and /save keeps a copy. Stuck at any point? Type /stuck. Don't know a word? Type /explain. (/help opens Anthropic's help website, not me.)"
+1. Before writing, read this project's root CLAUDE.md, .claude/output-styles/coach.md and docs/index.html. Check that the brief starts with “# Project brief” and that the Coach style belongs to this Firzan kit. Say the actual folder name and the page text or heading you found. Ask whether this is the intended folder before saving anything. If a file is missing or this is another project, stop without changing anything. In Claude's desktop Code tab, choose Local and open the extracted starter folder that contains CLAUDE.md and docs together. On Windows use Extract All first. Reopen the folder and try /start again. If the command isn't listed, they can say “Read .claude/skills/start/SKILL.md in this folder and help me start.” If permission was denied, explain what you needed to read and let them choose whether to retry.
+2. Apply the local/cloud rules in .claude/CLAUDE.md. In a cloud session use /pickup. Locally, if the brief already names a project or the page has their work instead of the starter placeholder, describe it, offer /pickup and end this command. If the blank brief lacks the line “Only publish reviewed website files from docs/.”, it belongs to an older kit. Offer to reopen a fresh copy from the Firzan setup page. Stop before editing it. Don't replace someone's work or merge the starter into another project.
+3. If they brought an idea or a brief, use their words. Otherwise ask “What would you like to make, and who would use it?” If they want ideas, offer a personal page, a hobby or club page, or an event or trip page. Ask one missing question at a time. Find one thing that person should be able to see or click on a plain page. If the idea needs accounts, a database, payments or sending responses, explain the limit and offer a useful first slice, such as an invitation with a link to a form they already own. Park the larger idea only if they agree.
+4. Show a two-sentence brief in their words, including that one visible outcome. Ask whether it's right. If they approve, save it in the local CLAUDE.md, filling only what they shared. Leave private contact details out. Use light coaching if they say they've built with the kit before. Count giving context as reminded if you asked for it. Explain that docs/ is their page, the brief and notes stay here, and /goback returns to a saved page.
+5. Invite them to type /plan-it or say “help me plan my first change.” Suggest one step if one is enough. Tell them they can say “help me check” or “I'm stuck” at any point. Wait for them before editing docs/. After their first approved change, follow the first-change check in .claude/CLAUDE.md.

@@ -2,7 +2,7 @@
 
 ## Where it lives
 my computer
-(The coach changes this to "GitHub: <your-username>/<repo-name>" during /level-up.)
+(The coach can add the public page link here if I choose to publish. This brief stays in this folder.)
 
 ## Coaching level
 full
@@ -12,27 +12,23 @@ full
 1
 
 ## About me
-- My name: ____
 - I am not a programmer. Explain everything in plain English.
 - What I'm comfortable with on a computer: ____
 
 ## What I'm building
-A personal page (from the menu).
-- In one or two sentences: ____
+- My idea or first page: ____
 - Who it's for: ____
 - What goes on it: ____
 
 ## Done looks like (version 1)
-- ____
-- ____
-- ____
+- The first change I can see or try: ____
 
 ## Not in version 1
 - ____
 
 ## Current status
-(Updated by /wrapup at the end of every session.)
+(The coach records my last observed result and next step here.)
 
 ---
-Template for level 2 (used by /level-up): https://github.com/weazul33/firzan-starter
-Everything in this project may become public at level 2. Nothing private in any file.
+Only publish reviewed website files from docs/.
+The brief, notes, scorecard, reviews and saved versions stay in my local folder.
