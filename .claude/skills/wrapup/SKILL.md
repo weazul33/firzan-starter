@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 Identify the actual workspace using .claude/CLAUDE.md.
 
-**Cloud session:** Leave every learning file untouched. Describe the last change, what the learner personally checked, whether it was merged, and one small next action in chat. If a website change is unsaved or unmerged, explain that a new cloud session on main won't see it and offer /save or /ship for the website only. Give a private handoff they can keep if they want to remember more. A fresh /pickup reconstructs only the merged website. Stop here.
+**Cloud session:** Leave every learning file untouched. Describe the last change, what the learner personally checked, and whether it was merged. If a website change is unsaved or unmerged, explain that a new cloud session on main won't see it and offer /save or /ship for the website only. Give them an optional private handoff in chat, including any next change they chose. If they come back, reopen this same cloud repository and type /pickup. A fresh session can reconstruct only the merged website. Stop here.
 
 **Local session**
 
@@ -19,7 +19,7 @@ Identify the actual workspace using .claude/CLAUDE.md.
    For the first question, accept any answer that means going back to the last save. Then add one line so it works outside this kit: in any Claude Code project, ask Claude to go back to your last saved version, or, if their session offers /rewind, inspect what it would restore before choosing it.
 4. Write the build review to reviews/session-NN.md using the format below. If there's no reviews/ folder yet, this is the first review: writing the file makes the folder. Tag up to ten moves that actually occurred, in order. A short session can have just one. Every ?!, ? and ?? gets a "Better:" line. Use your moves log and the "Today" notes you kept in step 1. Use only moves that actually happened this session, described only with what they said or did: don't add details they didn't give, such as which checks they tried or where a photo came from. Keep the learner’s observed result distinct from any check the coach ran.
 5. Show them the review in plain words: the best move, the one to work on, and the counts.
-6. Tell them how to pick up next time: /pickup. If they haven't published, remind them the page is local and /level-up is optional. If they have, distinguish the live copy from local edits.
+6. Give the verified full path of the current project folder in local chat so they can distinguish copies with the same name: “If you come back, open Code in Claude Desktop, start a Local session, choose Open folder… and open [full path of this folder]. Type /pickup.” Keep that private path out of published files. If the command is missing in that folder, they can say “Read .claude/skills/pickup/SKILL.md in this folder and help me pick up my project.” If they haven't published, remind them the page is local and /level-up is optional. If they have, distinguish the live copy from local edits.
 
 Tags:
 !! Brilliant: a habit done on their own at the moment it mattered most.
