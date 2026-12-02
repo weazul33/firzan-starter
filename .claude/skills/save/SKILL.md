@@ -18,6 +18,6 @@ At level 2 (GitHub):
 3. Say: "Saved on GitHub, not live yet. /ship puts it live." Stop here.
 
 After a local save:
-4. Add one line to the log in NOTES.md: the label and what works now.
+4. Add one line to NOTES.md with the label and what the learner actually checked. If they saved partway through, include the unfinished check. Saving files doesn't confirm a result.
 5. Update HABITS.md: count habit 6 under "On my own" if they typed /save without you suggesting it or mentioning the no-save trap in your last reply, otherwise under "Reminded."
 6. Tell them in one line what was saved and that /goback can bring it back any time.
