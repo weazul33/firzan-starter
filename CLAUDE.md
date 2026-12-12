@@ -30,5 +30,6 @@ full
 (The coach records my last observed result and next step here.)
 
 ---
+To see whether my build saves time on a batch of work, I can type /measure.
 Only publish reviewed website files from docs/.
 The brief, notes, scorecard, reviews and saved versions stay in my local folder.

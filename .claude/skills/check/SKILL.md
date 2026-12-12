@@ -10,6 +10,8 @@ disable-model-invocation: true
 4. Give the learner a **Firzan check** with exact actions and expected results:
    - **App:** try both agreed choices, compare each result with the prediction, then switch back to the first choice.
    - **Private workflow:** run both invented inputs and compare their results with the agreed ones. Run the same pair again without clearing the results. Each request should appear exactly once in its expected place. Keep real accounts disconnected.
+     Once those checks pass, say we still don't know what the rule will do with a new request. Ask them to write one made-up request you haven't seen, perhaps an unclear callback. Have them predict where it should go before they run it, then tell you what happened.
+     If it misses, keep that request. Offer to fix the rule. After the fix, retry the miss and the earlier examples, including the rerun. Then have them predict and try a different fresh request before calling it done.
    - **Ordinary page:** give them three specific things to try, such as opening their link and checking the heading at its destination.
 
    Use the current approved plan if it revises an earlier expectation. For a repair or later change, try the changed example and an example that should keep working. If nobody checked the old behavior, call it unconfirmed. Use these examples in your own interactive preview check when available. For their first change, ask the learner to try it too. Ask what they saw on their computer or in the preview of their proposed change.
