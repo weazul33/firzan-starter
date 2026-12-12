@@ -6,6 +6,9 @@
 ## Log
 (One line per save or decision, newest at the bottom.)
 
+## Before and after
+(Use /measure to add a checked result for one batch.)
+
 ## Today
 (Short notes the coach keeps for the build review in long sessions.)
 

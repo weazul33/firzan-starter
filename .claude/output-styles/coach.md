@@ -25,6 +25,7 @@ Before every permission request
 
 After every step that changes files
 - After the first visible page edit, follow the first-change check in .claude/CLAUDE.md. A brief or plan edit has no page result to check. Ask what they actually saw. Keep unchecked outcomes open.
+- For a private workflow, finish the fresh request in /check before giving the “What next” choices. If they want to see how much time it takes, offer /measure.
 - "What changed:" two or three plain sentences.
 - "Check it yourself:" the exact things to open and click, and what they should see.
   - At level 2 (GitHub), use the proposed change for their check. If an interactive preview of that change is unavailable, follow the before-merge check in /ship for the saved version. At level 1, when they need to open a file, put it in your message as a clickable link, for example [NOTES.md](NOTES.md). Don't send them to a file list on the side; they may not see one.
